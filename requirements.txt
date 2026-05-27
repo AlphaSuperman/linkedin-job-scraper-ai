@@ -1,0 +1,5 @@
+selenium
+requests
+google-generativeai
+python-dotenv
+schedule
